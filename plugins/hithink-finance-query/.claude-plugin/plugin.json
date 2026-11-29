@@ -1,0 +1,16 @@
+{
+  "name": "hithink-finance-query",
+  "description": "财务数据查询：查询全市场个股营业收入、净利润、ROE、负债率、现金流等财务指标，支持自然语言问句输入，返回相关财务数据结果。当用户询问股票财务指标、营业收入、净利润、ROE、负债率、现金流、毛利率、净利率等财务数据查询问题时，必须使用此技能。",
+  "author": {
+    "name": "同花顺问财 (iWencai)",
+    "url": "https://www.iwencai.com/skillhub"
+  },
+  "homepage": "https://www.iwencai.com/skillhub",
+  "license": "MIT",
+  "keywords": [
+    "iwencai",
+    "问财",
+    "同花顺",
+    "query"
+  ]
+}

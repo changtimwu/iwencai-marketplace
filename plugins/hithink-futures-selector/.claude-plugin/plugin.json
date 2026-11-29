@@ -1,0 +1,16 @@
+{
+  "name": "hithink-futures-selector",
+  "description": "问财选期货期权：通过行情、波动率、产销、会员持仓、会员榜单、行权等多条件组合筛选期货期权。返回符合条件的相关期货期权数据。当用户询问期货筛选、期权筛选问题时，必须使用此技能。",
+  "author": {
+    "name": "同花顺问财 (iWencai)",
+    "url": "https://www.iwencai.com/skillhub"
+  },
+  "homepage": "https://www.iwencai.com/skillhub",
+  "license": "MIT",
+  "keywords": [
+    "iwencai",
+    "问财",
+    "同花顺",
+    "selector"
+  ]
+}

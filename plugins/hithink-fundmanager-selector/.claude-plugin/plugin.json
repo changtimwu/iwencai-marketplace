@@ -1,0 +1,16 @@
+{
+  "name": "hithink-fundmanager-selector",
+  "description": "问财选基金经理：根据历史业绩、管理规模、投资风格、风险控制等维度筛选公募基金经理。返回符合条件的相关基金经理数据。当用户询问基金经理筛选问题时，必须使用此技能。",
+  "author": {
+    "name": "同花顺问财 (iWencai)",
+    "url": "https://www.iwencai.com/skillhub"
+  },
+  "homepage": "https://www.iwencai.com/skillhub",
+  "license": "MIT",
+  "keywords": [
+    "iwencai",
+    "问财",
+    "同花顺",
+    "selector"
+  ]
+}

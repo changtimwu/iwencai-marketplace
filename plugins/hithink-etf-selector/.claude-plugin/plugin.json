@@ -1,0 +1,16 @@
+{
+  "name": "hithink-etf-selector",
+  "description": "问财选ETF：根据行情、跟踪指数基本面、规模、风格类型等条件筛选ETF。返回符合条件的相关ETF数据。当用户询问ETF筛选问题时，必须使用此技能。",
+  "author": {
+    "name": "同花顺问财 (iWencai)",
+    "url": "https://www.iwencai.com/skillhub"
+  },
+  "homepage": "https://www.iwencai.com/skillhub",
+  "license": "MIT",
+  "keywords": [
+    "iwencai",
+    "问财",
+    "同花顺",
+    "selector"
+  ]
+}

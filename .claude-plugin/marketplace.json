@@ -1,0 +1,275 @@
+{
+  "name": "iwencai",
+  "owner": {
+    "name": "changtimwu"
+  },
+  "metadata": {
+    "description": "同花顺问财 SkillHub skills (hithink series) packaged as Claude Code plugins. Requires IWENCAI_API_KEY."
+  },
+  "plugins": [
+    {
+      "name": "hithink-astock-selector",
+      "source": "./plugins/hithink-astock-selector",
+      "description": "问财选A股：通过自然语言查询进行 A 股股票筛选，支持行情指标、技术形态、财务指标、行业概念等多条件组合筛选。返回符合条件的相关股票数据。当用户询问针对行情、财务数据、技术指标、行业概念等A股股票筛选相关问题时，必须使用此技能。",
+      "category": "selector",
+      "keywords": [
+        "iwencai",
+        "问财",
+        "同花顺",
+        "selector"
+      ]
+    },
+    {
+      "name": "hithink-basicinfo-query",
+      "source": "./plugins/hithink-basicinfo-query",
+      "description": "基本资料查询：查询全品类标的（股票、指数、基金、期货、期权、转债、债券、理财、保险等）的基础信息、发行主体、机构资料、费率、上市地点、上市日期等静态信息，支持自然语言问句输入，返回相关基本资料数据结果。当用户询问股票基本信息、基金资料、期货合约信息、债券资料、费率信息、上市日期等基本资料查询问题时，必须使用此技能。",
+      "category": "query",
+      "keywords": [
+        "iwencai",
+        "问财",
+        "同花顺",
+        "query"
+      ]
+    },
+    {
+      "name": "hithink-business-query",
+      "source": "./plugins/hithink-business-query",
+      "description": "公司经营数据查询：查询主营业务构成、主要客户、供应商、参控股公司、股权投资、重大合同等经营相关数据，支持自然语言问句输入，返回相关经营数据结果。当用户询问主营业务构成、主要客户、供应商信息、参控股公司、股权投资、重大合同等经营数据查询问题时，必须使用此技能。",
+      "category": "query",
+      "keywords": [
+        "iwencai",
+        "问财",
+        "同花顺",
+        "query"
+      ]
+    },
+    {
+      "name": "hithink-cb-selector",
+      "source": "./plugins/hithink-cb-selector",
+      "description": "问财选可转债：通过转股溢价率、正股表现、评级、剩余期限等多条件组合筛选可转债。返回符合条件的相关可转债数据。当用户询问可转债筛选问题时，必须使用此技能。",
+      "category": "selector",
+      "keywords": [
+        "iwencai",
+        "问财",
+        "同花顺",
+        "selector"
+      ]
+    },
+    {
+      "name": "hithink-etf-selector",
+      "source": "./plugins/hithink-etf-selector",
+      "description": "问财选ETF：根据行情、跟踪指数基本面、规模、风格类型等条件筛选ETF。返回符合条件的相关ETF数据。当用户询问ETF筛选问题时，必须使用此技能。",
+      "category": "selector",
+      "keywords": [
+        "iwencai",
+        "问财",
+        "同花顺",
+        "selector"
+      ]
+    },
+    {
+      "name": "hithink-event-query",
+      "source": "./plugins/hithink-event-query",
+      "description": "事件数据查询：查询个股业绩预告、增发、质押、解禁、调研、监管函等事件数据，支持自然语言问句输入，返回相关事件数据结果。当用户询问业绩预告、增发配股、股权质押、限售解禁、机构调研、监管函等事件数据查询问题时，必须使用此技能。",
+      "category": "query",
+      "keywords": [
+        "iwencai",
+        "问财",
+        "同花顺",
+        "query"
+      ]
+    },
+    {
+      "name": "hithink-finance-query",
+      "source": "./plugins/hithink-finance-query",
+      "description": "财务数据查询：查询全市场个股营业收入、净利润、ROE、负债率、现金流等财务指标，支持自然语言问句输入，返回相关财务数据结果。当用户询问股票财务指标、营业收入、净利润、ROE、负债率、现金流、毛利率、净利率等财务数据查询问题时，必须使用此技能。",
+      "category": "query",
+      "keywords": [
+        "iwencai",
+        "问财",
+        "同花顺",
+        "query"
+      ]
+    },
+    {
+      "name": "hithink-fund-query",
+      "source": "./plugins/hithink-fund-query",
+      "description": "基金理财查询：对基金做业绩、持仓、风险、评级、获奖、基金经理、基金公司综合分析，支持自然语言问句输入，返回相关基金理财数据结果。当用户询问基金查询、基金业绩、基金持仓、基金风险、基金评级、基金获奖、基金经理、基金公司分析等基金理财相关问题时，必须使用此技能。",
+      "category": "query",
+      "keywords": [
+        "iwencai",
+        "问财",
+        "同花顺",
+        "query"
+      ]
+    },
+    {
+      "name": "hithink-fund-selector",
+      "source": "./plugins/hithink-fund-selector",
+      "description": "问财选基金：根据基金类型、业绩、基金经理、风险、持仓、资产配置等维度筛选公募基金。返回符合条件的相关基金数据。当用户询问基金筛选问题时，必须使用此技能。",
+      "category": "selector",
+      "keywords": [
+        "iwencai",
+        "问财",
+        "同花顺",
+        "selector"
+      ]
+    },
+    {
+      "name": "hithink-fundcompany-selector",
+      "source": "./plugins/hithink-fundcompany-selector",
+      "description": "问财选基金公司：根据管理规模、旗下产品业绩、投研实力、风险评级等维度筛选公募基金公司。返回符合条件的相关基金公司数据。当用户询问基金公司筛选问题时，必须使用此技能。",
+      "category": "selector",
+      "keywords": [
+        "iwencai",
+        "问财",
+        "同花顺",
+        "selector"
+      ]
+    },
+    {
+      "name": "hithink-fundmanager-selector",
+      "source": "./plugins/hithink-fundmanager-selector",
+      "description": "问财选基金经理：根据历史业绩、管理规模、投资风格、风险控制等维度筛选公募基金经理。返回符合条件的相关基金经理数据。当用户询问基金经理筛选问题时，必须使用此技能。",
+      "category": "selector",
+      "keywords": [
+        "iwencai",
+        "问财",
+        "同花顺",
+        "selector"
+      ]
+    },
+    {
+      "name": "hithink-futures-query",
+      "source": "./plugins/hithink-futures-query",
+      "description": "期货期权数据查询：查询期货期权的行情、波动率、产销、会员持仓、会员榜单、行权等多种数据，支持自然语言问句输入，返回相关期货期权数据结果。当用户询问期货期权的行情、波动率、产销、会员持仓、会员榜单、行权等问题时，必须使用此技能。",
+      "category": "query",
+      "keywords": [
+        "iwencai",
+        "问财",
+        "同花顺",
+        "query"
+      ]
+    },
+    {
+      "name": "hithink-futures-selector",
+      "source": "./plugins/hithink-futures-selector",
+      "description": "问财选期货期权：通过行情、波动率、产销、会员持仓、会员榜单、行权等多条件组合筛选期货期权。返回符合条件的相关期货期权数据。当用户询问期货筛选、期权筛选问题时，必须使用此技能。",
+      "category": "selector",
+      "keywords": [
+        "iwencai",
+        "问财",
+        "同花顺",
+        "selector"
+      ]
+    },
+    {
+      "name": "hithink-hkstock-selector",
+      "source": "./plugins/hithink-hkstock-selector",
+      "description": "问财选港股：通过自然语言查询进行港股筛选，支持行情指标、财务指标、行业概念、陆港通等多条件组合筛选。返回符合条件的相关港股数据。当用户询问港股筛选问题时，必须使用此技能。",
+      "category": "selector",
+      "keywords": [
+        "iwencai",
+        "问财",
+        "同花顺",
+        "selector"
+      ]
+    },
+    {
+      "name": "hithink-industry-query",
+      "source": "./plugins/hithink-industry-query",
+      "description": "行业数据查询：查询行业估值、财务、盈利、行情、板块排名等数据，支持自然语言问句输入，返回相关行业数据结果。当用户询问行业数据、行业估值、行业排名、行业财务、行业盈利、行业行情、板块排名等行业相关问题时，必须使用此技能。",
+      "category": "query",
+      "keywords": [
+        "iwencai",
+        "问财",
+        "同花顺",
+        "query"
+      ]
+    },
+    {
+      "name": "hithink-insresearch-query",
+      "source": "./plugins/hithink-insresearch-query",
+      "description": "机构研究与评级查询：查询研报评级、业绩预测、ESG、信用评级、主体评级、基金评级、券商金股等机构观点数据，支持自然语言问句输入，返回相关机构研究数据结果。当用户询问研报评级、业绩预测、ESG评级、信用评级、主体评级、基金评级、券商金股等机构研究数据查询问题时，必须使用此技能。",
+      "category": "query",
+      "keywords": [
+        "iwencai",
+        "问财",
+        "同花顺",
+        "query"
+      ]
+    },
+    {
+      "name": "hithink-macro-query",
+      "source": "./plugins/hithink-macro-query",
+      "description": "宏观数据查询：查询 GDP、CPI、PPI、利率、汇率、社融等宏观经济指标，支持自然语言问句输入，返回相关宏观经济数据结果。当用户询问宏观经济数据、GDP、CPI、PPI、利率、汇率、社融、M2、PMI、工业增加值、消费、投资、进出口等宏观经济指标查询问题时，必须使用此技能。",
+      "category": "query",
+      "keywords": [
+        "iwencai",
+        "问财",
+        "同花顺",
+        "query"
+      ]
+    },
+    {
+      "name": "hithink-management-query",
+      "source": "./plugins/hithink-management-query",
+      "description": "公司股东股本查询：查询股本结构、股权结构、股东户数、前十大股东/流通股东、主要持有人、实控人等股权信息，支持自然语言问句输入，返回相关股东股本数据结果。当用户询问股本结构、股东户数、前十大股东、股权质押、实控人、主要持有人等股东股本数据查询问题时，必须使用此技能。",
+      "category": "query",
+      "keywords": [
+        "iwencai",
+        "问财",
+        "同花顺",
+        "query"
+      ]
+    },
+    {
+      "name": "hithink-market-query",
+      "source": "./plugins/hithink-market-query",
+      "description": "行情数据查询：获取股票、ETF、指数等实时价格、涨跌幅、成交量、主力资金流向、大小单、技术指标等行情数据，支持自然语言问句输入，返回相关行情数据结果。当用户询问股票价格、ETF行情、指数行情、涨跌幅、成交量、资金流向、技术指标等行情数据查询问题时，必须使用此技能。",
+      "category": "query",
+      "keywords": [
+        "iwencai",
+        "问财",
+        "同花顺",
+        "query"
+      ]
+    },
+    {
+      "name": "hithink-sector-selector",
+      "source": "./plugins/hithink-sector-selector",
+      "description": "问财选板块：通过行业估值、资金流向、涨跌幅、板块类型等多条件组合筛选市场板块。返回符合条件的相关板块数据。当用户询问板块筛选问题时，必须使用此技能。",
+      "category": "selector",
+      "keywords": [
+        "iwencai",
+        "问财",
+        "同花顺",
+        "selector"
+      ]
+    },
+    {
+      "name": "hithink-usstock-selector",
+      "source": "./plugins/hithink-usstock-selector",
+      "description": "问财选美股：通过自然语言查询进行美股筛选，支持行情指标、财务指标、行业概念、业绩预测、研报评级等多条件组合筛选。返回符合条件的相关美股数据。当用户询问美股筛选问题时，必须使用此技能。",
+      "category": "selector",
+      "keywords": [
+        "iwencai",
+        "问财",
+        "同花顺",
+        "selector"
+      ]
+    },
+    {
+      "name": "hithink-zhishu-query",
+      "source": "./plugins/hithink-zhishu-query",
+      "description": "指数数据查询：查询上证指数、沪深300、创业板指、恒生指数、纳斯达克指数等指数行情数据，支持涨跌幅、成交量、点位等指标查询，返回相关指数数据结果。当用户询问指数数据、上证指数、沪深300、创业板指、恒生指数、纳斯达克指数、指数行情、指数涨跌幅、指数点位等问题时，必须使用此技能。",
+      "category": "query",
+      "keywords": [
+        "iwencai",
+        "问财",
+        "同花顺",
+        "query"
+      ]
+    }
+  ]
+}

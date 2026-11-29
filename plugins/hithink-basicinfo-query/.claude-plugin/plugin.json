@@ -1,0 +1,16 @@
+{
+  "name": "hithink-basicinfo-query",
+  "description": "基本资料查询：查询全品类标的（股票、指数、基金、期货、期权、转债、债券、理财、保险等）的基础信息、发行主体、机构资料、费率、上市地点、上市日期等静态信息，支持自然语言问句输入，返回相关基本资料数据结果。当用户询问股票基本信息、基金资料、期货合约信息、债券资料、费率信息、上市日期等基本资料查询问题时，必须使用此技能。",
+  "author": {
+    "name": "同花顺问财 (iWencai)",
+    "url": "https://www.iwencai.com/skillhub"
+  },
+  "homepage": "https://www.iwencai.com/skillhub",
+  "license": "MIT",
+  "keywords": [
+    "iwencai",
+    "问财",
+    "同花顺",
+    "query"
+  ]
+}

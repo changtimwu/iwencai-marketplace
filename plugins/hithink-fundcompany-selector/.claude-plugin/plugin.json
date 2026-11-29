@@ -1,0 +1,16 @@
+{
+  "name": "hithink-fundcompany-selector",
+  "description": "问财选基金公司：根据管理规模、旗下产品业绩、投研实力、风险评级等维度筛选公募基金公司。返回符合条件的相关基金公司数据。当用户询问基金公司筛选问题时，必须使用此技能。",
+  "author": {
+    "name": "同花顺问财 (iWencai)",
+    "url": "https://www.iwencai.com/skillhub"
+  },
+  "homepage": "https://www.iwencai.com/skillhub",
+  "license": "MIT",
+  "keywords": [
+    "iwencai",
+    "问财",
+    "同花顺",
+    "selector"
+  ]
+}

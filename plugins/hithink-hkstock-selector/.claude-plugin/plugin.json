@@ -1,0 +1,16 @@
+{
+  "name": "hithink-hkstock-selector",
+  "description": "问财选港股：通过自然语言查询进行港股筛选，支持行情指标、财务指标、行业概念、陆港通等多条件组合筛选。返回符合条件的相关港股数据。当用户询问港股筛选问题时，必须使用此技能。",
+  "author": {
+    "name": "同花顺问财 (iWencai)",
+    "url": "https://www.iwencai.com/skillhub"
+  },
+  "homepage": "https://www.iwencai.com/skillhub",
+  "license": "MIT",
+  "keywords": [
+    "iwencai",
+    "问财",
+    "同花顺",
+    "selector"
+  ]
+}
