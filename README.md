@@ -50,6 +50,21 @@ skill 會用 `<plugin>:<skill>` 的名稱出現，例如 `hithink-market-query:h
 
 **更新：** 非官方 marketplace 預設不會自動更新。可以在 `/plugin` → Marketplaces 裡開啟 auto-update，或手動執行 `/plugin marketplace update iwencai`。
 
+## 一次裝進 WorkBuddy
+
+WorkBuddy 桌面版沒有第三方 marketplace，「Upload Skill」一次只能上傳一個資料夾。Upload 實際做的事很單純：把資料夾複製到 `~/.workbuddy-ai/skills/<name>/`，再加一個 `_user_meta.json`。`scripts/install-workbuddy.py` 用同樣的方式一次裝好全部的 skill：
+
+```bash
+python3 scripts/install-workbuddy.py              # 從這個 repo 安裝 WorkBuddy 還沒有的 skill
+python3 scripts/install-workbuddy.py --src ~/.claude/plugins/marketplaces/iwencai   # 改從 Claude Code 已加入的 marketplace 複製
+python3 scripts/install-workbuddy.py --update     # 覆蓋已安裝的 skill（保留原本的 _user_meta.json）
+python3 scripts/install-workbuddy.py --dry-run    # 只列出會做什麼
+```
+
+執行完以後，**完全結束 WorkBuddy（⌘Q）再重新打開**，就能在 Skills → Installed 看到這些 skill。macOS 上實測過：22 個全部出現。
+
+複製過去的是一份副本，不會跟著這個 repo 更新。要更新時，先執行 `git pull`（或在 Claude Code 執行 `/plugin marketplace update iwencai`），再用 `--update` 跑一次，然後重開 WorkBuddy。
+
 ## Plugins
 
 | Plugin | 中文名 | 類型 |
