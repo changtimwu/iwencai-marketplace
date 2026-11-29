@@ -30,6 +30,24 @@ skill 的 `scripts/cli.py` 只用 Python 標準庫，只要有 `python3` 就能�
 
 skill 會用 `<plugin>:<skill>` 的名稱出現，例如 `hithink-market-query:hithink-market-query`。平常直接用自然語言問就好，Claude 會依照 skill 的說明自動選用。
 
+### 截圖
+
+**1. 加入以後，`/plugin` → Marketplaces 會出現 `iwencai`，並顯示 22 個可安裝的 plugin**
+
+![Marketplaces 分頁](docs/images/01-marketplaces.png)
+
+**2. 在 Discover 分頁搜尋 `iwen`，就能列出所有 hithink plugin，按空白鍵勾選**
+
+![Discover 搜尋 iwen](docs/images/02-discover.png)
+
+**3. 勾選要的 plugin（`[✔]`）後安裝**
+
+![Discover 勾選安裝](docs/images/03-discover-installed.png)
+
+**4. 在 Installed 分頁確認，每個 plugin 都標示 `iwencai · 1 skill`**
+
+![Installed 分頁](docs/images/04-installed.png)
+
 **更新：** 非官方 marketplace 預設不會自動更新。可以在 `/plugin` → Marketplaces 裡開啟 auto-update，或手動執行 `/plugin marketplace update iwencai`。
 
 ## Plugins
